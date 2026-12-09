@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple and interactive To-Do List application">
+    <title>TaskFlow - To Do List</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">Task<span>Flow</span></div>
+        <p>Organize your day, one task at a time.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="todo-card">
+
+            <div class="top-section">
+                <div>
+                    <h1>My Tasks</h1>
+                    <p>Manage your daily activities</p>
+                </div>
+
+                <div class="task-count">
+                    <span id="totalTasks">0</span>
+                    <small>Tasks</small>
+                </div>
+            </div>
+
+            <form id="todoForm" class="todo-form">
+                <label for="taskInput">Add a new task</label>
+
+                <div class="input-group">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What needs to be done?"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" id="addBtn">
+                        + Add Task
+                    </button>
+                </div>
+            </form>
+
+            <div class="filter-section">
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="active">
+                    Active
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    Completed
+                </button>
+            </div>
+
+            <div class="task-info">
+                <span id="remainingTasks">0 tasks remaining</span>
+                <button id="clearCompleted" type="button">
+                    Clear Completed
+                </button>
+            </div>
+
+            <ul id="todoList" class="todo-list">
+            </ul>
+
+            <div id="emptyMessage" class="empty-message">
+                <div class="empty-icon">📝</div>
+                <h3>No tasks yet!</h3>
+                <p>Add your first task to get started.</p>
+            </div>
+
+            <div class="footer">
+                <p>Stay focused. Stay productive.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="./css/main.js"></script>
+
+</body>
+</html>
